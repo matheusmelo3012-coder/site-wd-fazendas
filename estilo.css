@@ -11124,3 +11124,28 @@ a.text-dark:hover, a.text-dark:focus {
   max-width: 100%;
   max-height: 100%;
 }
+
+/* CABEÇALHO WD FAZENDAS */
+nav.navbar.site-header {
+  background-color: #173d2b !important;
+  padding: 15px 0;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.site-header .navbar-brand,
+.site-header .nav-link {
+  color: #ffffff !important;
+}
+
+.site-header .nav-link {
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+.site-header .nav-link:hover {
+  color: #d4bd82 !important;
+}
+
+.site-header .navbar-toggler {
+  border-color: #ffffff;
+}
